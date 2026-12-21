@@ -1,6 +1,6 @@
 // 자동 생성(scripts/write-sw.mjs). 고치지 말 것.
-const CACHE = 'eng-f8139e668d43';
-const FILES = ["./","assets/index-DPv_56H4.js","assets/index-DYLmr24d.css","course.json","course.version","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const CACHE = 'eng-958f3c703430';
+const FILES = ["./","assets/index-BZzoc5Tn.js","assets/index-sd4bjyux.css","course.json","course.version","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); });
 self.addEventListener('message', (e) => { if (e.data === 'skipWaiting') self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
